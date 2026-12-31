@@ -1,0 +1,11 @@
+# Blutter toolchain & Dart SDK build
+blutter/
+
+# Original APKs and extracted binaries
+*.apk
+extracted/
+APKCube.txt
+
+# Keep only app-specific disassembly (skip huge Flutter/Dart framework dumps)
+decompiled/asm/*
+!decompiled/asm/xiangyue/
